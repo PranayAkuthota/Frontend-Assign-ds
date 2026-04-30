@@ -1,0 +1,138 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.orb1 {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(230,57,70,0.25) 0%, transparent 70%);
+  top: -100px;
+  left: -100px;
+  pointer-events: none;
+}
+
+.orb2 {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,214,10,0.15) 0%, transparent 70%);
+  bottom: -80px;
+  right: -80px;
+  pointer-events: none;
+}
+
+.card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 24px;
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+/* Pokéball */
+.ball {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 4px solid var(--white);
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(230,57,70,0.5);
+}
+.ballTop { position: absolute; top: 0; left: 0; right: 0; height: 50%; background: var(--red); }
+.ballBottom { position: absolute; bottom: 0; left: 0; right: 0; height: 50%; background: var(--white); }
+.ballBand { position: absolute; top: 50%; left: 0; right: 0; height: 5px; background: #111; transform: translateY(-50%); z-index: 1; }
+.ballBtn { position: absolute; top: 50%; left: 50%; width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 4px solid #111; transform: translate(-50%, -50%); z-index: 2; }
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  color: var(--white);
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.lite { color: var(--yellow); }
+
+.sub {
+  color: var(--gray);
+  font-size: 0.88rem;
+  text-align: center;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.oauthBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 20px;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  width: 100%;
+  transition: transform 0.15s, box-shadow 0.15s, filter 0.15s;
+  border: none;
+}
+
+.oauthBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+  filter: brightness(1.05);
+}
+
+.oauthBtn:active {
+  transform: translateY(0);
+}
+
+.google {
+  background: #fff;
+  color: #333;
+}
+
+.github {
+  background: #24292e;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.skipBtn {
+  background: transparent;
+  border: none;
+  color: var(--gray);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 4px 0;
+  transition: color 0.15s;
+  margin-top: 4px;
+}
+
+.skipBtn:hover {
+  color: var(--white);
+}

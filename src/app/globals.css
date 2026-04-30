@@ -1,0 +1,39 @@
+:root {
+  --red: #e63946;
+  --red-dark: #c1121f;
+  --yellow: #ffd60a;
+  --black: #0d0d0d;
+  --dark: #1a1a2e;
+  --dark2: #16213e;
+  --white: #f8f9fa;
+  --gray: #adb5bd;
+  --shadow-hover: 0 8px 32px rgba(0,0,0,0.6);
+  --radius: 12px;
+  --font-heading: 'Russo One', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--dark);
+  color: var(--white);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(230,57,70,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 90%, rgba(255,214,10,0.06) 0%, transparent 50%);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dark2); }
+::-webkit-scrollbar-thumb { background: var(--red); border-radius: 3px; }
+
+button { cursor: pointer; font-family: var(--font-body); border: none; outline: none; }
+input { font-family: var(--font-body); outline: none; }
+img { display: block; }
+a { text-decoration: none; color: inherit; }

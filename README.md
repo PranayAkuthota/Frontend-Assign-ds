@@ -33,17 +33,20 @@ cp .env.example .env.local
 Edit `.env.local`:
 
 ```env
+# NextAuth
 NEXTAUTH_URL=http://localhost:3000
-NEXTAUTH_SECRET=run-this-to-generate: openssl rand -base64 32
+NEXTAUTH_SECRET=lMUsxBhhDe25RAu7hNIyfmCeTRyHiK7TmWVaOYUN4fs=
 
-# Google OAuth — https://console.cloud.google.com/
-GOOGLE_CLIENT_ID=...
-GOOGLE_CLIENT_SECRET=...
+# Google OAuth
+# Get these from https://console.cloud.google.com/
+GOOGLE_CLIENT_ID=1056299164263-dtebg25cogs89o2hmmcfccfno285cq6k.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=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
 
-# GitHub OAuth — https://github.com/settings/developers
-GITHUB_CLIENT_ID=...
-GITHUB_CLIENT_SECRET=...
-```
+# GitHub OAuth (alternative)
+# Get these from https://github.com/settings/developers
+GITHUB_CLIENT_ID=Ov23lixWZfPD5OBpSgUK
+GITHUB_CLIENT_SECRET=b997288ed12f40e856395064f21869ed70fb5c0f
+
 
 ### 3. Set up OAuth providers
 

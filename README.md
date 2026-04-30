@@ -78,8 +78,8 @@ Open [http://localhost:3000](http://localhost:3000)
 npm run build
 npm start
 
-# Deploy to Vercel (recommended):
-# Push to GitHub → import on vercel.com → add env vars in dashboard
+# Deployed to Vercel 
+https://frontend-assign-ds.vercel.app/
 ```
 
 ---
